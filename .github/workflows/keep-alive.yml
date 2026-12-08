@@ -13,5 +13,4 @@ jobs:
         run: |
           curl -s -o /dev/null -w "HTTP Status: %{http_code}\n" \
             -H "apikey: sb_publishable_uLnsKY1fErD_awfyvkvU2w_qw-f3WHl" \
-            -H "Authorization: Bearer sb_publishable_uLnsKY1fErD_awfyvkvU2w_qw-f3WHl" \
-            "https://kyjvmnzuoqqfiopgkklo.supabase.co/rest/v1/"
+            "https://kyjvmnzuoqqfiopgkklo.supabase.co/auth/v1/health"
